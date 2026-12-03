@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+.pytest_cache/
+data/index/
+data/ingested/
+data/books/*
+!data/books/README.md
+eval/results.json
+*.db-journal

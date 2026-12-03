@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AyurSetu · Classical Ayurveda Reference</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Sanskrit&family=Hind:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#/ask">
+        <span class="brand-mark">आ</span>
+        <span>
+          <span class="brand-name">AyurSetu</span>
+          <span class="brand-sub">Classical Reference Library</span>
+        </span>
+      </a>
+      <a class="new-chat" href="#/ask" id="new-chat"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>New search</a>
+      <nav class="nav" id="nav">
+        <a href="#/ask" data-view="ask"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H8l-4 4z"/></svg>Ask the Samhitas</a>
+        <a href="#/chikitsa" data-view="chikitsa"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"/><path d="M12 10v5M9.5 12.5h5"/></svg>Chikitsa by Acharya</a>
+        <a href="#/disease" data-view="disease"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11l3 3v13H5z"/><path d="M9 10h6M9 14h6M9 18h3"/></svg>Disease-wise</a>
+        <a href="#/yogas" data-view="yogas"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 10h12l-1.5 9h-9z"/><path d="M9 10V6a3 3 0 0 1 6 0v4"/></svg>Formulation-wise</a>
+        <a href="#/compare" data-view="compare"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M5 8l-3 6h6zM19 8l-3 6h6z"/><path d="M5 8h14"/></svg>Acharya comparison</a>
+        <a href="#/search" data-view="search"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg>Passage search</a>
+        <a href="#/about" data-view="about"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 11v5M12 8h.01"/></svg>About &amp; safety</a>
+      </nav>
+      <details class="side-section side-fold" open>
+        <summary class="side-label">Diseases in the books · <span id="disease-count"></span></summary>
+        <input id="disease-filter" class="side-filter" placeholder="Filter diseases…" aria-label="Filter diseases" />
+        <div id="disease-list" class="disease-list scroll"></div>
+      </details>
+      <div class="side-section">
+        <div class="side-label">Classical chikitsa yogas</div>
+        <div id="yoga-list" class="disease-list"></div>
+      </div>
+      <div class="side-foot">
+        <div id="status-pill" class="status-pill">connecting…</div>
+        <p>Educational reference tool. Not a substitute for a qualified Ayurveda practitioner.</p>
+      </div>
+    </aside>
+
+    <main class="main">
+      <button class="menu-btn" id="menu-btn" aria-label="Menu">☰</button>
+      <div id="view"></div>
+    </main>
+  </div>
+
+  <div class="modal" id="modal" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-x" data-close aria-label="Close">×</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

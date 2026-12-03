@@ -1,0 +1,209 @@
+{
+  "_comment": "TEST FIXTURE ONLY (not loaded by the app). Small hand-made records used by the unit tests. Every Sanskrit verse below is transcribed from the project presentation slides (Pandu Roga case example and formulation slides). Nothing has been checked against a printed edition, so every record is marked 'demo_unverified'. Interpretations are the project team's notes from the same slides. Replace or verify these through the expert review screen (or re-import this file after edits) before any real-world use.",
+  "texts": [
+    {
+      "id": "charaka",
+      "name": "Charaka Samhita",
+      "name_sa": "चरकसंहिता",
+      "acharya": "Charaka",
+      "abbreviation": "Ch.",
+      "edition": "Not yet specified (demo records transcribed from the project presentation)",
+      "license_note": "Classical Sanskrit text is public domain; editions, translations and commentaries may be copyrighted. Record the edition here."
+    },
+    {
+      "id": "sushruta",
+      "name": "Sushruta Samhita",
+      "name_sa": "सुश्रुतसंहिता",
+      "acharya": "Sushruta",
+      "abbreviation": "Su.",
+      "edition": "Not yet specified (demo records transcribed from the project presentation)",
+      "license_note": "Classical Sanskrit text is public domain; editions, translations and commentaries may be copyrighted. Record the edition here."
+    },
+    {
+      "id": "ashtanga_hridaya",
+      "name": "Ashtanga Hridaya",
+      "name_sa": "अष्टाङ्गहृदयम्",
+      "acharya": "Vagbhata",
+      "abbreviation": "A.H.",
+      "edition": "Awaiting ingestion",
+      "license_note": "Classical Sanskrit text is public domain; editions, translations and commentaries may be copyrighted. Record the edition here."
+    }
+  ],
+  "passages": [
+    {
+      "id": "charaka.ci.16.40",
+      "text_id": "charaka",
+      "sthana": "Chikitsa Sthana",
+      "sthana_sa": "चिकित्सास्थानम्",
+      "adhyaya": 16,
+      "adhyaya_title": "Pandurogachikitsitam (पाण्डुरोगचिकित्सितम्)",
+      "shloka_start": 40,
+      "shloka_end": 40,
+      "sanskrit": "तत्र पाण्ड्वामयी स्निग्धस्तीक्ष्णैरूर्ध्वानुलोमिकैः।\nसंशोध्यो मृदुभिस्तिक्तैः कामली तु विरेचनैः॥",
+      "hindi": null,
+      "english": null,
+      "interpretation": "Pandu Roga: appropriate Shodhana (purification) after Snehana (oleation), using suitable therapeutic procedures. Kamala: Virechana (purgation) as described in the classical reference.",
+      "interpretation_source": "Project team (presentation slides)",
+      "verification_status": "demo_unverified",
+      "notes": "Transcribed from the project slides. Text, verse number and edition must be verified before this record is marked verified."
+    },
+    {
+      "id": "sushruta.u.44.20",
+      "text_id": "sushruta",
+      "sthana": "Uttara Tantra",
+      "sthana_sa": "उत्तरतन्त्रम्",
+      "adhyaya": 44,
+      "adhyaya_title": "Pandurogapratishedha (पाण्डुरोगप्रतिषेधः)",
+      "shloka_start": 20,
+      "shloka_end": 20,
+      "sanskrit": "हरेच्च दोषान् बहुशोऽल्पमात्राञ्\nश्वयेद्धि दोषेष्वतिनिर्हतेषु॥",
+      "hindi": null,
+      "english": null,
+      "interpretation": "Emphasises eliminating the Doshas repeatedly, in small quantities. Cautions against excessive elimination of the Doshas.",
+      "interpretation_source": "Project team (presentation slides)",
+      "verification_status": "demo_unverified",
+      "notes": "Transcribed from the project slides. Text, verse number and edition must be verified before this record is marked verified."
+    },
+    {
+      "id": "sushruta.u.44.16",
+      "text_id": "sushruta",
+      "sthana": "Uttara Tantra",
+      "sthana_sa": "उत्तरतन्त्रम्",
+      "adhyaya": 44,
+      "adhyaya_title": "Pandurogapratishedha (पाण्डुरोगप्रतिषेधः)",
+      "shloka_start": 16,
+      "shloka_end": 16,
+      "sanskrit": "साध्यन्तु पाण्ड्वामयिनं समीक्ष्य स्निग्धं घृतेनोर्ध्वमधश्च शुद्धम्।\nसम्पादयेत् क्षौद्रघृतप्रगाढैर्हरीतकीचूर्णयुतैः प्रयोगैः॥",
+      "hindi": null,
+      "english": null,
+      "interpretation": "Treatment is chosen after assessing the patient's condition (curable Pandu). Refers to Snehana with ghee, Shodhana (upward and downward purification), and preparations containing Haritaki powder with honey and ghee.",
+      "interpretation_source": "Project team (presentation slides)",
+      "verification_status": "demo_unverified",
+      "notes": "Transcribed from the project slides. Text, verse number and edition must be verified before this record is marked verified."
+    },
+    {
+      "id": "charaka.ci.16.93-94",
+      "text_id": "charaka",
+      "sthana": "Chikitsa Sthana",
+      "sthana_sa": "चिकित्सास्थानम्",
+      "adhyaya": 16,
+      "adhyaya_title": "Pandurogachikitsitam (पाण्डुरोगचिकित्सितम्)",
+      "shloka_start": 93,
+      "shloka_end": 94,
+      "sanskrit": "पुनर्नवा त्रिवृद्व्योषविडङ्गं दारु चित्रकम्॥९३॥\nकुष्ठं हरिद्रे त्रिफला दन्ती चव्यं कलिङ्गकाः।\nपिप्पली पिप्पलीमूलं मुस्तं चेति पलोन्मितम्॥९४॥",
+      "hindi": null,
+      "english": null,
+      "interpretation": "Lists the drugs of Punarnava Mandura: Punarnava, Trivrit, Vyosha, Vidanga, Daru, Chitraka, Kushtha, the two Haridras, Triphala, Danti, Chavya, Kalingaka, Pippali, Pippalimula and Musta, each measured as one pala (पलोन्मितम्).",
+      "interpretation_source": "Project team (presentation slides)",
+      "verification_status": "demo_unverified",
+      "notes": "Transcribed from the project slides. The Mandura component and the preparation method are given in the verses that follow; they are not yet in the database."
+    },
+    {
+      "id": "charaka.ci.16.70-71",
+      "text_id": "charaka",
+      "sthana": "Chikitsa Sthana",
+      "sthana_sa": "चिकित्सास्थानम्",
+      "adhyaya": 16,
+      "adhyaya_title": "Pandurogachikitsitam (पाण्डुरोगचिकित्सितम्)",
+      "shloka_start": 70,
+      "shloka_end": 71,
+      "sanskrit": "अयोरजः समं व्योषं त्रिफलां च त्रिकण्टकम्।\nविदारीं चूर्णयित्वा तु मधुना सर्पिषा सह॥",
+      "hindi": null,
+      "english": null,
+      "interpretation": "Iron powder (Ayoraja) with Vyosha, Triphala, Trikantaka and Vidari in equal measure (समं), powdered and taken with honey and ghee.",
+      "interpretation_source": "Project team (presentation slides)",
+      "verification_status": "demo_unverified",
+      "notes": "Transcribed from the project slides, where it is shown as Navayasa Churna. Reviewer: confirm the verse text, the verse numbers and that this verse corresponds to Navayasa Churna in the chosen edition."
+    }
+  ],
+  "diseases": [
+    {
+      "id": "pandu",
+      "name": "Pandu Roga",
+      "name_sa": "पाण्डुरोग",
+      "aliases": ["Pandu", "Pāṇḍu", "Panduroga", "पाण्डु", "पाण्डुरोगः", "anaemia", "anemia", "pallor"],
+      "description": "Disease-wise reference set for Pandu Roga across Charaka and Sushruta (demo records from the project slides).",
+      "links": [
+        {"passage_id": "charaka.ci.16.40", "section": "chikitsa_sutra"},
+        {"passage_id": "sushruta.u.44.20", "section": "chikitsa_sutra"},
+        {"passage_id": "sushruta.u.44.16", "section": "chikitsa_sutra"},
+        {"passage_id": "charaka.ci.16.93-94", "section": "yoga", "note": "Punarnava Mandura"},
+        {"passage_id": "charaka.ci.16.70-71", "section": "yoga", "note": "Navayasa Churna"}
+      ]
+    },
+    {
+      "id": "kamala",
+      "name": "Kamala",
+      "name_sa": "कामला",
+      "aliases": ["Kāmalā", "Kamla", "कामला", "jaundice"],
+      "description": "Kamala is addressed alongside Pandu in Charaka Chikitsa Sthana 16.",
+      "links": [
+        {"passage_id": "charaka.ci.16.40", "section": "chikitsa_sutra", "note": "Virechana for the Kamala patient"}
+      ]
+    },
+    {
+      "id": "amavata",
+      "name": "Amavata",
+      "name_sa": "आमवात",
+      "aliases": ["Āmavāta", "Ama vata", "आमवात", "आमवातः"],
+      "description": "Planned for Phase 1. No classical references indexed yet, so the assistant will report insufficient evidence.",
+      "links": []
+    }
+  ],
+  "yogas": [
+    {
+      "id": "punarnava_mandura",
+      "name": "Punarnava Mandura",
+      "name_sa": "पुनर्नवामण्डूर",
+      "kalpana": "Mandura",
+      "aliases": ["Punarnava Mandoor", "Punarnava Mandur", "पुनर्नवा मण्डूर", "पुनर्नवादि मण्डूर"],
+      "primary_passage_id": "charaka.ci.16.93-94",
+      "preparation": null,
+      "matra": null,
+      "anupana": null,
+      "verification_status": "demo_unverified",
+      "notes": "Ingredient list taken word-for-word from Ch. Chi. 16/93–94 as transcribed. Preparation, Matra and Anupana are in later verses not yet in the database.",
+      "passages": [{"passage_id": "charaka.ci.16.93-94", "role": "ingredients"}],
+      "diseases": [{"disease_id": "pandu", "passage_id": "charaka.ci.16.93-94"}],
+      "ingredients": [
+        {"dravya": "Punarnava", "dravya_sa": "पुनर्नवा", "quantity_as_stated": "पलोन्मितम् (one pala)"},
+        {"dravya": "Trivrit", "dravya_sa": "त्रिवृत्", "quantity_as_stated": "पलोन्मितम् (one pala)"},
+        {"dravya": "Vyosha", "dravya_sa": "व्योष", "quantity_as_stated": "पलोन्मितम् (one pala)", "note": "Group term; its components should be confirmed from the commentary."},
+        {"dravya": "Vidanga", "dravya_sa": "विडङ्ग", "quantity_as_stated": "पलोन्मितम् (one pala)"},
+        {"dravya": "Daru", "dravya_sa": "दारु", "quantity_as_stated": "पलोन्मितम् (one pala)", "note": "Identity to be confirmed from the commentary."},
+        {"dravya": "Chitraka", "dravya_sa": "चित्रक", "quantity_as_stated": "पलोन्मितम् (one pala)"},
+        {"dravya": "Kushtha", "dravya_sa": "कुष्ठ", "quantity_as_stated": "पलोन्मितम् (one pala)"},
+        {"dravya": "Haridre (two Haridras)", "dravya_sa": "हरिद्रे", "quantity_as_stated": "पलोन्मितम् (one pala)", "note": "Dual form in the verse."},
+        {"dravya": "Triphala", "dravya_sa": "त्रिफला", "quantity_as_stated": "पलोन्मितम् (one pala)"},
+        {"dravya": "Danti", "dravya_sa": "दन्ती", "quantity_as_stated": "पलोन्मितम् (one pala)"},
+        {"dravya": "Chavya", "dravya_sa": "चव्य", "quantity_as_stated": "पलोन्मितम् (one pala)"},
+        {"dravya": "Kalingaka", "dravya_sa": "कलिङ्गक", "quantity_as_stated": "पलोन्मितम् (one pala)", "note": "Identity to be confirmed from the commentary."},
+        {"dravya": "Pippali", "dravya_sa": "पिप्पली", "quantity_as_stated": "पलोन्मितम् (one pala)"},
+        {"dravya": "Pippalimula", "dravya_sa": "पिप्पलीमूल", "quantity_as_stated": "पलोन्मितम् (one pala)"},
+        {"dravya": "Musta", "dravya_sa": "मुस्त", "quantity_as_stated": "पलोन्मितम् (one pala)"}
+      ]
+    },
+    {
+      "id": "navayasa_churna",
+      "name": "Navayasa Churna",
+      "name_sa": "नवायसचूर्ण",
+      "kalpana": "Churna",
+      "aliases": ["Navayas Churna", "Navayasam", "नवायस चूर्ण", "नवायसम्"],
+      "primary_passage_id": "charaka.ci.16.70-71",
+      "preparation": "चूर्णयित्वा: powdered (as stated in the verse)",
+      "matra": null,
+      "anupana": "मधुना सर्पिषा सह: with honey and ghee (as stated in the verse)",
+      "verification_status": "demo_unverified",
+      "notes": "Verse-to-yoga mapping is taken from the project slides and must be confirmed by a reviewer.",
+      "passages": [{"passage_id": "charaka.ci.16.70-71", "role": "ingredients"}],
+      "diseases": [{"disease_id": "pandu", "passage_id": "charaka.ci.16.70-71"}],
+      "ingredients": [
+        {"dravya": "Ayoraja (iron powder)", "dravya_sa": "अयोरजः", "quantity_as_stated": "समं (equal measure)"},
+        {"dravya": "Vyosha", "dravya_sa": "व्योष", "quantity_as_stated": "समं (equal measure)", "note": "Group term; its components should be confirmed from the commentary."},
+        {"dravya": "Triphala", "dravya_sa": "त्रिफला", "quantity_as_stated": "समं (equal measure)"},
+        {"dravya": "Trikantaka", "dravya_sa": "त्रिकण्टक", "quantity_as_stated": "समं (equal measure)", "note": "Identity to be confirmed from the commentary."},
+        {"dravya": "Vidari", "dravya_sa": "विदारी", "quantity_as_stated": "समं (equal measure)"}
+      ]
+    }
+  ]
+}

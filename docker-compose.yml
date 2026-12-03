@@ -1,0 +1,27 @@
+# Default:            docker compose up --build              → app only, database answers
+# With AyurParam:     docker compose --profile llm up --build → app + Ollama serving AyurParam
+#   then once:        docker compose exec ollama ollama pull hf.co/A-Aryam/AyurParam-GGUF:Q4_K_M
+services:
+  app:
+    build:
+      context: .
+      args:
+        WITH_VECTORS: "false"
+    ports: ["8000:8000"]
+    environment:
+      AYUR_LLM_BACKEND: ${AYUR_LLM_BACKEND:-extractive}
+      AYUR_OLLAMA_URL: http://ollama:11434
+      AYUR_ADMIN_TOKEN: ${AYUR_ADMIN_TOKEN:-change-me}
+    volumes:
+      - ayur-data:/app/data
+
+  ollama:
+    image: ollama/ollama:latest
+    profiles: ["llm"]
+    ports: ["11434:11434"]
+    volumes:
+      - ollama-models:/root/.ollama
+
+volumes:
+  ayur-data:
+  ollama-models:

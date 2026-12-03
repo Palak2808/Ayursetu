@@ -1,0 +1,32 @@
+{
+  "_help": "Copy this file per book. Page numbers are PDF page numbers (1 = first page of the file), not the printed page numbers. If you list 'adhyayas' with page ranges the chapter numbering is exact; otherwise chapters are detected from colophons (इति … अध्यायः) starting at 'start_adhyaya'. 'disease_map' links every verse of an Adhyaya to a disease (ids from the diseases table) so disease-wise views work immediately; links are still shown as unverified until reviewed.",
+  "id_prefix": "charaka",
+  "text": {
+    "id": "charaka",
+    "name": "Charaka Samhita",
+    "name_sa": "चरकसंहिता",
+    "acharya": "Charaka",
+    "abbreviation": "Ch.",
+    "edition": "e.g. Vidyotini Hindi commentary, Chaukhambha Bharati Academy",
+    "publisher": "",
+    "year": "",
+    "translator": ""
+  },
+  "auto_adhyaya": true,
+  "sections": [
+    {
+      "sthana": "Chikitsa Sthana",
+      "sthana_code": "ci",
+      "sthana_sa": "चिकित्सास्थानम्",
+      "start_page": 1,
+      "end_page": 40,
+      "start_adhyaya": 16,
+      "adhyayas": [
+        {"number": 16, "title": "Pandurogachikitsitam (पाण्डुरोगचिकित्सितम्)", "start_page": 1, "end_page": 40}
+      ],
+      "disease_map": {
+        "16": {"disease_id": "pandu", "section": "chikitsa_sutra"}
+      }
+    }
+  ]
+}

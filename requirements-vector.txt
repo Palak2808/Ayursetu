@@ -1,0 +1,3 @@
+# Optional: dense multilingual retrieval (ChromaDB + sentence embeddings)
+chromadb>=0.5
+sentence-transformers>=2.7
