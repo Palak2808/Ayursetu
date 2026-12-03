@@ -13,11 +13,10 @@ RUN pip install --no-cache-dir -r requirements.txt \
 
 COPY . .
 RUN python -m ingest.build_index --no-vectors
-RUN AYUR_USE_VECTORS=off python -c "from app.retrieval.hybrid import Retriever; Retriever().load()"
+RUN AYUR_USE_VECTORS=off python -m app.retrieval.disk_index
 
 ENV AYUR_LLM_BACKEND=extractive \
     AYUR_USE_VECTORS=off \
-    AYUR_BM25_CACHE_TRUSTED=true \
     PYTHONUNBUFFERED=1
 EXPOSE 10000
 CMD ["sh", "-c", "uvicorn app.main:app --host 0.0.0.0 --port ${PORT:-10000}"]

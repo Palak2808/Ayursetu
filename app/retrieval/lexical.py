@@ -56,6 +56,12 @@ class BM25Index:
     def __len__(self) -> int:
         return len(self.ids)
 
+    def has_key(self, query_key: str) -> bool:
+        """Check corpus vocabulary without constructing another corpus-wide set."""
+        from .text_utils import key_matches
+
+        return any(key_matches(query_key, keys) for keys in self.word_keys)
+
     def _idf(self, tok: str) -> float:
         n, df = len(self.ids), len(self.postings.get(tok, ()))
         return math.log(1 + (n - df + 0.5) / (df + 0.5))

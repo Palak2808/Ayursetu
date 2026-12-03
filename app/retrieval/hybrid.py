@@ -14,9 +14,9 @@ from typing import Any
 
 from .. import db
 from ..config import settings
+from .disk_index import DiskBM25Index
 from .lexical import BM25Index
 from .query import INTENT_SECTIONS, QueryAnalysis
-from .text_utils import coverage_keys, key_matches
 from .vector import VectorIndex
 
 log = logging.getLogger(__name__)
@@ -107,12 +107,16 @@ class Retriever:
         self.translated: set[str] = set()
 
     def load(self) -> "Retriever":
-        self.bm25 = load_trusted_bm25_cache()
+        self.bm25 = DiskBM25Index.open_if_exists(settings.index_dir / "bm25.sqlite3")
         if self.bm25 is not None:
+            self.translated = db.translated_passage_ids()
+        else:
+            self.bm25 = load_trusted_bm25_cache()
+        if self.bm25 is not None and not isinstance(self.bm25, DiskBM25Index):
             # In the deployed image, database and index were built together. Read
             # only the small translated-ID set instead of materializing all rows.
             self.translated = db.translated_passage_ids()
-        else:
+        elif self.bm25 is None:
             passages = db.all_passages()
             self.translated = {p["id"] for p in passages if p.get("hindi") or p.get("english")}
             self.bm25 = load_or_build_bm25(passages)
@@ -212,10 +216,7 @@ class Retriever:
         from ..translit import words as _words
         from .text_utils import content_keys as _ck
         surface = {_ck(w)[0]: w for w in _words(qa.query) if _ck(w)}
-        unmatched = [
-            surface.get(k, k) for k in keys
-            if not any(key_matches(k, doc_keys) for doc_keys in self.bm25.word_keys)
-        ]
+        unmatched = [surface.get(k, k) for k in keys if not self.bm25.has_key(k)]
         needed = settings.min_query_coverage if not unmatched else max(settings.min_query_coverage, 0.75)
         best_cov = max(h.coverage for h in hits)
         best_vec = max((h.vector_similarity or 0.0) for h in hits)
